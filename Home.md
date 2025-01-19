@@ -53,4 +53,7 @@ You should the same install sdk and runtime as below
 
 ![Screenshot 2025-01-19 151842](https://github.com/user-attachments/assets/c401403d-bc63-4b71-a454-68f0dffd0f7a)
 
+## Add Unit Test to the project
+https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-nunit
+
 
