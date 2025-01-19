@@ -12,7 +12,7 @@ Clone the project from github. In the project's root directory run
 git pull
 
 sudo docker build -t webhookapi-image -f Dockerfile .
-sudo docker run -p 5133:8080 --name core-webhookapi webhookapi-image
+sudo docker run -d -p 5133:8080 --name core-webhookapi webhookapi-image
 ```
 
 ## Remove container and docker image
