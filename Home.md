@@ -15,6 +15,14 @@ ENTRYPOINT ["dotnet", "WebhookApi.dll"]`
 ```
 not
 ```
-```
 ENTRYPOINT ["dotnet", "Dotnet.Docker.dll"]`
+```
+
+## Run the following command to install sdk and runtime, see https://learn.microsoft.com/en-us/dotnet/core/install/linux-ubuntu-install?tabs=dotnet9&pivots=os-linux-ubuntu-2404
+```
+sudo add-apt-repository ppa:dotnet/backports
+sudo apt-get update && \
+  sudo apt-get install -y dotnet-sdk-9.0
+sudo apt-get update && \
+  sudo apt-get install -y aspnetcore-runtime-9.0
 ```
