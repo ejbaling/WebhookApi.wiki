@@ -15,6 +15,12 @@ sudo docker build -t webhookapi-image -f Dockerfile .
 sudo docker run -p 5133:8080 --name core-webhookapi webhookapi-image
 ```
 
+## Remove container and docker image
+```
+sudo docker remove core-webhookapi
+sudo docker rmi webhookapi-image
+```
+
 ## Troubleshooting
 
 ![Screenshot 2025-01-19 150512](https://github.com/user-attachments/assets/3a895e58-9147-4067-a627-0c3660ce39b4)
