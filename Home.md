@@ -38,4 +38,12 @@ sudo apt-get update && \
   sudo apt-get install -y aspnetcore-runtime-9.0
 ```
 ## To check what sdk and runtime are installed
+```
+dotnet --list-sdks
+dotnet --list-runtimes
+```
+
+You should the same install sdk and runtime as below
+![Screenshot 2025-01-19 151842](https://github.com/user-attachments/assets/c401403d-bc63-4b71-a454-68f0dffd0f7a)
+
 
