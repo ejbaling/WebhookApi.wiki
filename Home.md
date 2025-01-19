@@ -6,6 +6,15 @@ References:
 * https://github.com/tkanos/dotnetCoreWebApiDocker
 * https://github.com/BorisWilhelms/create-dotnet-devcert
 
+## Build and run image in ubuntu
+Clone the project from github. In the project's root directory run
+```
+git pull
+
+sudo docker build -t webhookapi-image -f Dockerfile .
+sudo docker run -p 5133:8080 --name core-webhookapi webhookapi-image
+```
+
 ## Troubleshooting
 
 ![Screenshot 2025-01-19 150512](https://github.com/user-attachments/assets/3a895e58-9147-4067-a627-0c3660ce39b4)
@@ -18,7 +27,9 @@ not
 ENTRYPOINT ["dotnet", "Dotnet.Docker.dll"]`
 ```
 
-## Run the following command to install sdk and runtime, see https://learn.microsoft.com/en-us/dotnet/core/install/linux-ubuntu-install?tabs=dotnet9&pivots=os-linux-ubuntu-2404
+## Run the following command to install sdk and runtime
+
+See https://learn.microsoft.com/en-us/dotnet/core/install/linux-ubuntu-install?tabs=dotnet9&pivots=os-linux-ubuntu-2404
 ```
 sudo add-apt-repository ppa:dotnet/backports
 sudo apt-get update && \
@@ -26,3 +37,5 @@ sudo apt-get update && \
 sudo apt-get update && \
   sudo apt-get install -y aspnetcore-runtime-9.0
 ```
+## To check what sdk and runtime are installed
+
