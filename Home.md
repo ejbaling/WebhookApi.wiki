@@ -58,4 +58,18 @@ You should the same install sdk and runtime as below
 * https://www.c-sharpcorner.com/article/the-ultimate-guide-to-writing-nunit-unit-tests-in-net-9/
 * https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-dotnet-test
 
+## sonarqube
+In your project's root directory run
+```
+dotnet tool install --global dotnet-sonarscanner
+```
+Execute the Scanner
 
+Running a SonarQube analysis is straightforward. You just need to execute the following commands at the root of your solution.
+```
+dotnet sonarscanner begin /k:"WebhookApi" /d:sonar.host.url="https://your-server.your-domain.ts.net"  /d:sonar.token="your-token"
+
+dotnet build
+
+dotnet sonarscanner end /d:sonar.token="your-token"
+```
