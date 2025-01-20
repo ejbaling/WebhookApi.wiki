@@ -73,3 +73,12 @@ dotnet build
 
 dotnet sonarscanner end /d:sonar.token="your-token"
 ```
+
+If you are having issues with the following
+![Screenshot 2025-01-20 210423](https://github.com/user-attachments/assets/2e1e6490-7f49-4ed9-a7f6-c50a13e6f5f7)
+
+Then remove
+```
+<PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+```
+from the project file that causes it (e.g. NUnitExample.Tests.csproj)
