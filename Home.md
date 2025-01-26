@@ -34,9 +34,11 @@ You should have the same install sdk and runtime as below
 
 ![Screenshot 2025-01-19 151842](https://github.com/user-attachments/assets/c401403d-bc63-4b71-a454-68f0dffd0f7a)
 
-Create a self signed certificate for .NET Core development in Ubuntu. Do not skip this step to avoid issues accessing the application using https.
+Create a self signed certificate for .NET Core development in Ubuntu.
 * https://github.com/BorisWilhelms/create-dotnet-devcert
 * https://github.com/BorisWilhelms/create-dotnet-devcert
+
+Do not skip this step to avoid issues accessing the application using https.
 ```
 sudo apt install libnss3-tools
 ./scripts/ubuntu-create-dotnet-devcert
