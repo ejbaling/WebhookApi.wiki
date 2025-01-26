@@ -6,6 +6,10 @@ References:
 * https://github.com/tkanos/dotnetCoreWebApiDocker
 * https://github.com/BorisWilhelms/create-dotnet-devcert
 
+## Build and Run Project in Windows using Visual Studio Code
+```
+dotnet build
+
 ## Build and run image in ubuntu
 Clone the project from github. In the project's root directory run
 ```
