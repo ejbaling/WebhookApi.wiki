@@ -35,10 +35,12 @@ You should the same install sdk and runtime as below
 
 ![Screenshot 2025-01-19 151842](https://github.com/user-attachments/assets/c401403d-bc63-4b71-a454-68f0dffd0f7a)
 
-Clone the project from github. In the project's root directory run
+From youe home directory, clone the project from github. In the project's root directory run
 ```
+mkdir src
+cd src
+git clone https://github.com/ejbaling/WebhookApi.git
 git pull
-
 sudo docker build -t webhookapi-image -f Dockerfile .
 sudo docker run -d -p 5133:8080 --name core-webhookapi webhookapi-image
 ```
