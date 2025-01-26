@@ -13,7 +13,7 @@ dotnet run
 ```
 
 ## Build and run image in ubuntu
-Using the Proxmox VM Id 104 (ubuntu-plex-server).
+Using Proxmox VM Id 104 (ubuntu-plex-server).
 
 Clone the project from github. In the project's root directory run
 ```
