@@ -4,7 +4,6 @@ References:
 * https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=windows&pivots=dotnet-9-0
 * https://learn.microsoft.com/en-us/dotnet/core/install/linux-ubuntu-install?tabs=dotnet9&pivots=os-linux-ubuntu-2404
 * https://github.com/tkanos/dotnetCoreWebApiDocker
-* https://github.com/BorisWilhelms/create-dotnet-devcert
 
 ## Build and run Project in Windows using Visual Studio Code
 ```
@@ -35,7 +34,15 @@ You should the same install sdk and runtime as below
 
 ![Screenshot 2025-01-19 151842](https://github.com/user-attachments/assets/c401403d-bc63-4b71-a454-68f0dffd0f7a)
 
-From youe home directory, clone the project from github. In the project's root directory run
+Create a self signed certificate for .NET Core development in Ubuntu
+* https://github.com/BorisWilhelms/create-dotnet-devcert
+* https://github.com/BorisWilhelms/create-dotnet-devcert
+```
+sudo apt install libnss3-tools
+./scripts/ubuntu-create-dotnet-devcert
+```
+
+From your home directory, clone the project from github. In the project's root directory run
 ```
 mkdir src
 cd src
