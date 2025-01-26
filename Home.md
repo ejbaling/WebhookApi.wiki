@@ -15,34 +15,7 @@ dotnet run
 ## Build and run image in ubuntu
 Using Proxmox VM Id 104 (ubuntu-plex-server).
 
-Clone the project from github. In the project's root directory run
-```
-git pull
-
-sudo docker build -t webhookapi-image -f Dockerfile .
-sudo docker run -d -p 5133:8080 --name core-webhookapi webhookapi-image
-```
-
-## Remove container and docker image
-```
-sudo docker stop core-webhookapi
-sudo docker remove core-webhookapi
-sudo docker rmi webhookapi-image
-```
-
-## Troubleshooting
-
-![Screenshot 2025-01-19 150512](https://github.com/user-attachments/assets/3a895e58-9147-4067-a627-0c3660ce39b4)
-* Make sure that "WebhookApi.dll" is the file in your \bin\Debug\net9.0 folder
-```
-ENTRYPOINT ["dotnet", "WebhookApi.dll"]`
-```
-not
-```
-ENTRYPOINT ["dotnet", "Dotnet.Docker.dll"]`
-```
-
-## Run the following command to install sdk and runtime
+Run the following command to install sdk and runtime
 
 See https://learn.microsoft.com/en-us/dotnet/core/install/linux-ubuntu-install?tabs=dotnet9&pivots=os-linux-ubuntu-2404
 ```
@@ -61,6 +34,33 @@ dotnet --list-runtimes
 You should the same install sdk and runtime as below
 
 ![Screenshot 2025-01-19 151842](https://github.com/user-attachments/assets/c401403d-bc63-4b71-a454-68f0dffd0f7a)
+
+Clone the project from github. In the project's root directory run
+```
+git pull
+
+sudo docker build -t webhookapi-image -f Dockerfile .
+sudo docker run -d -p 5133:8080 --name core-webhookapi webhookapi-image
+```
+
+## To remove container and docker image
+```
+sudo docker stop core-webhookapi
+sudo docker remove core-webhookapi
+sudo docker rmi webhookapi-image
+```
+
+## Troubleshooting
+
+![Screenshot 2025-01-19 150512](https://github.com/user-attachments/assets/3a895e58-9147-4067-a627-0c3660ce39b4)
+* Make sure that "WebhookApi.dll" is the file in your \bin\Debug\net9.0 folder
+```
+ENTRYPOINT ["dotnet", "WebhookApi.dll"]`
+```
+not
+```
+ENTRYPOINT ["dotnet", "Dotnet.Docker.dll"]`
+```
 
 ## Add Unit Test to the project
 * https://www.c-sharpcorner.com/article/the-ultimate-guide-to-writing-nunit-unit-tests-in-net-9/
