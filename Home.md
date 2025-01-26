@@ -53,6 +53,12 @@ git pull
 sudo docker build -t webhookapi-image -f Dockerfile .
 sudo docker run -d -p 5133:8080 --name core-webhookapi webhookapi-image
 ```
+
+Enter the following URL to check that it is working
+```
+http://10.0.0.121:5133/weatherforecast
+```
+
 Note: .NET Core project port when run in ubuntu is always 8080.
 
 ## Pushing and Pulling to and from Docker Hub - Pushing and Pulling to and from Docker Hub
@@ -69,6 +75,11 @@ Pull and run image in image in background
 ```
 sudo docker pull your-username/repository-name:latest
 sudo docker run -d -p 5133:8080 -- name core-webhookapi emmanueljomer/webhook-api:latest
+```
+
+Enter the following URL to check that it is working
+```
+http://10.0.0.121:5133/weatherforecast
 ```
 
 ## To remove container and docker image
