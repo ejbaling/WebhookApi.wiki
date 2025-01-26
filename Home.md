@@ -9,6 +9,8 @@ References:
 ## Build and Run Project in Windows using Visual Studio Code
 ```
 dotnet build
+dotnet run
+```
 
 ## Build and run image in ubuntu
 Clone the project from github. In the project's root directory run
