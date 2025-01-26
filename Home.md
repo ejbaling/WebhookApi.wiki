@@ -54,7 +54,20 @@ sudo docker build -t webhookapi-image -f Dockerfile .
 sudo docker run -d -p 5133:8080 --name core-webhookapi webhookapi-image
 ```
 
+## Pushing and Pulling to and from Docker Hub - Pushing and Pulling to and from Docker Hub
+Login to your Docker Hub web account
 
+Create a new repository (DO NOT SKIP THIS STEP)
+```
+sudo docker login --username=yourhubusername
+sudo docker tag local-image:latest your-username/repository-name:latest
+sudo docker push repository-name:latest
+```
+
+Pull image
+```
+sudo docker pull your-username/repository-name:latest
+```
 
 ## To remove container and docker image
 ```
