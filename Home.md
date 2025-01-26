@@ -6,7 +6,7 @@ References:
 * https://github.com/tkanos/dotnetCoreWebApiDocker
 * https://github.com/BorisWilhelms/create-dotnet-devcert
 
-## Build and Run Project in Windows using Visual Studio Code
+## Build and run Project in Windows using Visual Studio Code
 ```
 dotnet build
 dotnet run
