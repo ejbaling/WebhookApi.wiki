@@ -53,6 +53,7 @@ git pull
 sudo docker build -t webhookapi-image -f Dockerfile .
 sudo docker run -d -p 5133:8080 --name core-webhookapi webhookapi-image
 ```
+Note: .NET Core project port when run in ubuntu is always 8080.
 
 ## Pushing and Pulling to and from Docker Hub - Pushing and Pulling to and from Docker Hub
 Login to your Docker Hub web account
@@ -64,9 +65,10 @@ sudo docker tag local-image:latest your-username/repository-name:latest
 sudo docker push repository-name:latest
 ```
 
-Pull image
+Pull and run image in image in background
 ```
 sudo docker pull your-username/repository-name:latest
+sudo docker run -d -p 5133:8080 -- name core-webhookapi emmanueljomer/webhook-api:latest
 ```
 
 ## To remove container and docker image
