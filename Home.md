@@ -74,7 +74,7 @@ sudo docker push repository-name:latest
 Pull and run image in image in background
 ```
 sudo docker pull your-username/repository-name:latest
-sudo docker run -d -p 5133:8080 -- name core-webhookapi emmanueljomer/webhook-api:latest
+sudo docker run -d -p 5133:8080 --name core-webhookapi your-username/repository-name:latest
 ```
 
 Enter the following URL to check that it is working
