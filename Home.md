@@ -89,9 +89,14 @@ sudo docker remove core-webhookapi
 sudo docker rmi webhookapi-image
 ```
 
-#RabbitMQ Interactive mode fix
+##RabbitMQ Interactive mode fix
 ```
 sudo docker-compose up --build -d
+```
+
+## Check Docker Container Logs
+```
+sudo docker logs <container-name>
 ```
 
 ## Troubleshooting
