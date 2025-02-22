@@ -99,6 +99,19 @@ sudo docker-compose up --build -d
 sudo docker logs <container-name>
 ```
 
+## Docker build cleanup command
+Run this command from time to time as it could quickly make your system out of disk space
+```
+sudo docker system df
+sudo docker build prune
+```
+Other commands to free up space
+```
+sudo docker container prune
+sudo docker image prune
+sudo docker system prune
+```
+
 ## docker-compose.yaml file
 If the the user that is configured to run the image is not a root user then follow the following steps
 * Create the "logs" directory in the directory where you are running the docker-compose
