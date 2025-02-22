@@ -99,6 +99,12 @@ sudo docker-compose up --build -d
 sudo docker logs <container-name>
 ```
 
+## docker-compose.yaml file
+If the the user that is configured to run the image is not a root user then follow the following steps
+* Create the "logs" directory in the directory where you are running the docker-compose
+* Execute `chmod 777 logs`
+* Ensure that the volume mapping is correct `- ./logs:/logs`
+
 ## Troubleshooting
 
 ![Screenshot 2025-01-19 150512](https://github.com/user-attachments/assets/3a895e58-9147-4067-a627-0c3660ce39b4)
