@@ -53,10 +53,6 @@ git pull
 sudo docker build -t webhookapi-image -f Dockerfile .
 sudo docker run -d -p 5133:8080 --name core-webhookapi webhookapi-image
 ```
-Note: Set remote url if you are always being asked of your git credentials
-```
-git remote set-url origin git@github.com:ejbaling/your-repo.git
-```
 
 Enter the following URL to check that it is working
 ```
